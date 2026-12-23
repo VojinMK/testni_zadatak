@@ -1,0 +1,4 @@
+pypdf==7.4.2
+google-genai==3.12.0
+python-dotenv>=1.2,<2
+pydantic>=2.12,<3

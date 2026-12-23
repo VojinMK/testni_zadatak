@@ -1,0 +1,41 @@
+id,category,amount_eur,decision,reasoning
+1,meal,22.00,REJECTED,"The receipt includes alcohol, which is not reimbursable."
+2,software,480.00,MANUAL_REVIEW,"The software invoice totals 480.00 EUR, above the 200 EUR limit. Verify purchase authorization."
+3,accommodation,110.00,APPROVED,Room charges of 110.00 EUR meet the 120 EUR nightly limit.
+4,meal,60.00,APPROVED,"The meal with Omega Ltd costs 60.00 EUR, within the 80 EUR limit."
+5,services,150.00,APPROVED,The receipt shows a charge for conference room rental for a client presentation. The cost is within the 200 EUR limit.
+6,meal,25.00,APPROVED,"The meal costs 25.00 EUR, within the 30 EUR limit."
+7,software,80.00,APPROVED,The receipt shows a 12-month project management software license. The cost is within the 200 EUR limit.
+8,meal,18.00,MANUAL_REVIEW,Same receipt as claim 23. Check which submission is valid.
+9,meal,95.00,REJECTED,"The meal costs 95.00 EUR, above the 80 EUR limit."
+10,equipment,90.00,REJECTED,The receipt includes a wireless game controller and a sports simulation video game. Personal expenses are not reimbursable.
+11,services,60.00,MANUAL_REVIEW,The receipt lists a single line for general services without specific details. Verify the business purpose and supporting items.
+12,equipment,200.00,APPROVED,The receipt includes a mechanical keyboard and a wireless mouse classified as equipment. The cost is within the 200 EUR limit.
+13,transport,10.00,REJECTED,Claimed 30.00 EUR but the document shows 10.00 EUR.
+14,software,49.00,APPROVED,The receipt shows a single purchase of a digital icon pack license. The cost is within the 200 EUR limit.
+15,equipment,-20.00,MANUAL_REVIEW,Credit note for -20.00 EUR. Verify the original purchase and refund.
+16,accommodation,115.00,APPROVED,Room charges of 115.00 EUR meet the 120 EUR nightly limit.
+17,accommodation,140.00,APPROVED,Room charges of 110.00 EUR meet the 120 EUR nightly limit.
+18,equipment,450.00,MANUAL_REVIEW,"The equipment invoice totals 450.00 EUR, above the 200 EUR limit. Verify purchase authorization."
+19,meal,24.80,APPROVED,"The meal with Muller GmbH costs 24.80 EUR, within the 80 EUR limit."
+20,transport,14.00,APPROVED,The claim states a business purpose and the taxi fare matches the receipt.
+21,services,40.00,MANUAL_REVIEW,Same receipt as claim 25. Check which submission is valid.
+22,accommodation,300.00,REJECTED,"The room costs 150.00 EUR per night, above the 120 EUR limit."
+23,meal,18.00,MANUAL_REVIEW,Same receipt as claim 8. Check which submission is valid.
+24,transport,9.00,APPROVED,The fare matches the receipt and public transport is covered.
+25,services,40.00,MANUAL_REVIEW,Same receipt as claim 21. Check which submission is valid.
+26,services,150.00,APPROVED,The receipt lists an online course and a technical book for professional development. The cost is within the 200 EUR limit.
+27,services,100.00,APPROVED,The receipt shows a charge for contract translation services. The cost is within the 200 EUR limit.
+28,meal,40.00,REJECTED,"The meal costs 40.00 EUR, above the 30 EUR limit."
+29,other,45.00,MANUAL_REVIEW,The receipt lists two generic items without further detail to determine their nature or business purpose. Verify the business purpose and supporting items.
+30,equipment,530.00,MANUAL_REVIEW,"The equipment invoice totals 530.00 EUR, above the 200 EUR limit. Verify purchase authorization."
+31,services,35.00,APPROVED,"The receipt shows a coworking space day pass for a workday in Ljubljana, supporting the business purpose. The cost is within the 200 EUR limit."
+32,transport,12.00,APPROVED,The fare matches the receipt and public transport is covered.
+33,transport,12.00,MANUAL_REVIEW,The taxi receipt records a ride at 03:10. Verify the business reason for travel at this hour.
+34,equipment,150.00,APPROVED,"The receipt shows the purchase of a 24"" Full HD monitor intended for work. The cost is within the 200 EUR limit."
+35,software,-12.00,MANUAL_REVIEW,Credit note for -12.00 EUR. Verify the original purchase and refund.
+36,services,120.00,APPROVED,The receipt includes a workshop room rental for a team workshop. The cost is within the 200 EUR limit.
+37,transport,59.90,APPROVED,The fare matches the receipt and public transport is covered.
+38,software,12.00,APPROVED,"The receipt shows a monthly software subscription for CloudNote Pro, which supports a standard business purpose. The cost is within the 200 EUR limit."
+39,transport,30.00,APPROVED,The fare matches the receipt and public transport is covered.
+40,meal,6.00,APPROVED,"The meal costs 6.00 EUR, within the 30 EUR limit."

@@ -1,0 +1,11 @@
+.venv/
+.env
+.env.*
+!.env.example
+__pycache__/
+.pytest_cache/
+.cache/
+*.zip
+*.pdf
+!documents/document_*.pdf
+results.tmp
